@@ -1,0 +1,9 @@
+{
+  "name": "OfflineClass",
+  "short_name": "OfflineClass",
+  "start_url": "index.html",
+  "display": "standalone",
+  "background_color": "#050711",
+  "theme_color": "#765cff",
+  "description": "Learning that remains accessible when reliable internet does not."
+}
